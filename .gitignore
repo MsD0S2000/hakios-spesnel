@@ -51,3 +51,9 @@ qemu-kernel.log
 
 # the board lock bench takes for a run (BOARD.lock at the top)
 /*.lock
+
+# iOSOnAnd tracker
+.env
+.env.*
+cli.mjs
+TRACKER_QUEUE.md

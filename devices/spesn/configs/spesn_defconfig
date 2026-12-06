@@ -1,0 +1,4 @@
+# HakiOS defconfig for the Xiaomi Redmi Note 11 (spesn) (spesn): the common kernel, the sm6225 family's facts, and this device's own.
+#include common_defconfig
+#include sm6225.config
+#include spesn.config
